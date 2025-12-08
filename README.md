@@ -74,4 +74,23 @@ The project is organized into several main components:
 
 ---
 
+
 For more details, refer to the documentation and comments in each subfolder.
+
+### Citation
+Please cite our work using the following Bibtex entry:
+```bibtex
+@inproceedings{kim2025first,
+  title={First Attentions Last: Better Exploiting First Attentions for Efficient Parallel Training},
+  author={Kim, Gyudong and Na, Hyukju and Kim, Jin Hyeon and Jang, Hyunsung and Park, Jaemin and Hwang, Jaegi and Ha, Namkoo and Kim, Seungryong and Kim, Young Geun},
+  booktitle={The Thirty-ninth Annual Conference on Neural Information Processing Systems},
+  year={2025}
+}
+
+@article{kim2025first,
+  title={First Attentions Last: Better Exploiting First Attentions for Efficient Transformer Training},
+  author={Kim, Gyudong and Na, Hyukju and Kim, Jin Hyeon and Jang, Hyunsung and Park, Jaemin and Hwang, Jaegi and Ha, Namkoo and Kim, Seungryong and Kim, Young Geun},
+  journal={arXiv preprint arXiv:2510.14614},
+  year={2025}
+}
+```
