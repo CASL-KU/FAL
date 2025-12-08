@@ -1,4 +1,4 @@
-# NeurIPS2025_codeAppendix
+# NeurIPS2025 code Appendix for "First Attentions Last: Better Exploiting First Attentions for Efficient Parallel Training"
 
 This repository contains code to reproduce the experiments presented in **FAL: First Attentions Last**, an efficient Transformer architecture designed to reduce communication overhead in Tensor Parallelism.
 
@@ -94,3 +94,4 @@ Please cite our work using the following Bibtex entry:
   year={2025}
 }
 ```
+
